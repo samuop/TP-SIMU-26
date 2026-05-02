@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentación TP Simulación - UTN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+
+    <main class="presentation-container">
+        <!-- Slide 1: Intro -->
+        <section class="slide active" id="slide-1">
+            <h2 class="subtitle">UTN - Simulación</h2>
+            <h1 class="title-main">Trabajo Práctico</h1>
+            <p class="subtitle">Presentación Interactiva</p>
+        </section>
+
+        <!-- Slide 2: Placeholder for content -->
+        <section class="slide" id="slide-2">
+            <div class="content-box">
+                <h2 class="title-main" style="font-size: 3rem;">Introducción</h2>
+                <p style="font-size: 1.2rem; line-height: 1.6; color: rgba(255,255,255,0.7);">
+                    Esperando los documentos del Trabajo Práctico para integrar el contenido específico aquí...
+                </p>
+            </div>
+        </section>
+
+        <!-- Slide 3: Goals -->
+        <section class="slide" id="slide-3">
+            <div class="content-box">
+                <h2 class="title-main" style="font-size: 3rem;">Objetivos</h2>
+                <ul style="list-style: none; text-align: left; margin-top: 2rem;">
+                    <li style="margin-bottom: 1rem; display: flex; align-items: center;">
+                        <span style="color: var(--accent-color); margin-right: 1rem;">◈</span>
+                        Modelado de sistemas complejos
+                    </li>
+                    <li style="margin-bottom: 1rem; display: flex; align-items: center;">
+                        <span style="color: var(--accent-color); margin-right: 1rem;">◈</span>
+                        Simulación de eventos discretos
+                    </li>
+                    <li style="margin-bottom: 1rem; display: flex; align-items: center;">
+                        <span style="color: var(--accent-color); margin-right: 1rem;">◈</span>
+                        Análisis de resultados y métricas
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <div class="nav-controls">
+        <button class="nav-btn" id="prev-btn" aria-label="Anterior">←</button>
+        <button class="nav-btn" id="next-btn" aria-label="Siguiente">→</button>
+    </div>
+
+    <!-- GSAP for smooth animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

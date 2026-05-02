@@ -1,0 +1,15 @@
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Node (if applicable later)
+node_modules/
+dist/
+.env
+
+# Project specific
+*.log
